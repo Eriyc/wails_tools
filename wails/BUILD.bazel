@@ -1,0 +1,12 @@
+load(":private/toolchain.bzl", "wails_toolchain")
+
+toolchain_type(
+    name = "toolchain_type",
+    visibility = ["//visibility:public"],
+)
+
+exports_files([
+    "defs.bzl",
+    "README.md",
+])
+
