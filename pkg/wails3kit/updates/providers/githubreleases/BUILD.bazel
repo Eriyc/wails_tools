@@ -1,0 +1,16 @@
+load("@io_bazel_rules_go//go:def.bzl", "go_library", "go_test")
+
+go_library(
+    name = "githubreleases",
+    srcs = ["provider.go"],
+    importpath = "github.com/Eriyc/rules_wails/pkg/wails3kit/updates/providers/githubreleases",
+    visibility = ["//visibility:public"],
+    deps = ["//pkg/wails3kit/updates"],
+)
+
+go_test(
+    name = "githubreleases_test",
+    srcs = ["provider_test.go"],
+    embed = [":githubreleases"],
+    deps = ["//pkg/wails3kit/updates"],
+)

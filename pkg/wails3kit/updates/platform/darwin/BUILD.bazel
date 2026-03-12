@@ -1,0 +1,12 @@
+load("@io_bazel_rules_go//go:def.bzl", "go_library")
+
+go_library(
+    name = "darwin",
+    srcs = ["darwin.go"],
+    importpath = "github.com/Eriyc/rules_wails/pkg/wails3kit/updates/platform/darwin",
+    visibility = ["//visibility:public"],
+    deps = [
+        "//pkg/wails3kit/updates",
+        "//pkg/wails3kit/updates/platform",
+    ],
+)
